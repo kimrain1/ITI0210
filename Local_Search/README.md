@@ -1,0 +1,3 @@
+Ülesande käsk oli luua ruudustik, kus randomilt pannakse ruudustikule queen'id, queen ei tohi teiste queen'idega olla samal real, veerul või diagonaalil.
+Minu kood saab hästi hakkama 4-20 queen'iga, sealt edasi oleneb sellest, kuidas queen'id algselt paigutatud on.
+Programm ise näitab mitu step'i ja attempt'i on tehtud ka tulemuse saavutamiseks ning visuaalselt kuvab nii algse kui ka lõpliku pildi.
